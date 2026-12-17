@@ -1,0 +1,9 @@
+# Generated build files
+lex.yy.c
+small-c
+
+# Local backups
+small-c-original.l
+
+# Unrelated files
+roots.c
